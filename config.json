@@ -1,0 +1,10 @@
+
+{
+    "interval_seconds": 5,
+    "ignore_patterns": [
+        "*.tmp",
+        ".git",
+        "__pycache__",
+        "*.pyc"
+    ]
+}
